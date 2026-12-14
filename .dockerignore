@@ -5,3 +5,7 @@ vector_db/
 downloades/
 utils/downloades/
 *.pyc
+# ADDED: the local virtual environment is not needed in the image
+.venv/
+# ADDED: keep YouTube login cookies out of the Docker image
+*cookies*.txt

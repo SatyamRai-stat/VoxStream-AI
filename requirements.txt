@@ -3,7 +3,8 @@
 # FFmpeg installed and added to PATH
 
 # ── Audio / Video acquisition ─────────────────────────────────────────────────
-yt-dlp>=2024.4.9                  # Download audio from YouTube URLs
+# CHANGED: older yt-dlp fails with HTTP 403; [default] adds the yt-dlp-ejs solver scripts
+yt-dlp[default]>=2026.12.12       # Download audio from YouTube URLs
 pydub>=0.25.1                     # Audio file manipulation / format conversion
 ffmpeg-python>=0.2.0              # FFmpeg bindings (FFmpeg binary must be installed separately)
 

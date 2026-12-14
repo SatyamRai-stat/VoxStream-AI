@@ -4,3 +4,5 @@ __pycache__/
 *.pyc
 downloades/
 vector_db/
+# ADDED: never commit YouTube login cookies
+*cookies*.txt
